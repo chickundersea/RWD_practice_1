@@ -1,0 +1,118 @@
+nav{
+    background-color: #f1adc4;
+    height: 80px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px;
+}
+
+.logo1-wrap , .logo2-wrap{
+    width: 120px;
+    height: 80px;
+}
+
+.logo1 , .logo2{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.nav-menu{
+    width: 50%;
+    display: flex;
+    /* background-color: burlywood; */
+    align-items: center;
+    justify-content: space-around;
+    gap: 10px;
+    position: relative;
+
+}
+
+.menu{
+    line-height: 80px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    flex: 4;
+    background-color: lightpink;
+    position: relative;
+}
+
+.menu:hover{ 
+         border-bottom: #d37186 4px solid;
+}
+
+.second-menu{
+    display: none;
+    position: absolute;
+    line-height: 1.5;
+    background-color: rgb(131, 30, 214);
+    top: calc(100% + 10px);  
+    left: 20px;
+    letter-spacing: 2px;
+    width:80%;
+}
+.second-menu li{
+    padding: 10px;
+}
+
+.second-menu li:hover{
+    background-color: rgb(85, 62, 167);
+}
+
+.second-menu:hover{
+    display: block;
+}
+.second-menu::after{
+    content: "";
+    position: absolute;
+    top: -10px;
+    left: 0px;
+    border-width: 0 10px 10px 10px;
+    border-style: solid;
+    border-color: transparent transparent rgb(131, 30, 214) transparent;
+}
+
+.second-menu::before{
+    content: "";
+    position: absolute;
+    top: -10px;
+    left: -10px;
+    width: 100%;
+    height: 10px;
+    background-color: transparent;
+}
+
+
+
+.hotels-place, .where{
+    position: relative;
+}
+
+.third-menu{
+    display: none;
+    position: absolute;
+    line-height: 1.5;
+    background-color: rgb(116, 87, 223);
+    top: 20px;
+    left: 100% ;
+    width: max-content;
+  }
+
+  .third-menu li{
+    padding: 10px;
+  }
+  .third-menu li:hover{
+    background-color: rgb(85, 62, 167);
+
+  }
+
+  .menu:hover .second-menu{
+    display: block;
+  }
+
+  .where:hover .third-menu, .hotels-place:hover .third-menu{
+    display: block;
+  }

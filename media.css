@@ -1,0 +1,120 @@
+/* section{
+    width: 80%;
+    max-width: 600px;
+    margin: 100px auto;
+    background-color: lightgrey;
+    display: flex;
+} */
+
+.box {
+  width: 50%;
+  height: 200px;
+  font-size: 30px;
+  display: inline-block;
+}
+
+.aa {
+  background-color: lightcoral;
+  margin-right: 20px;
+}
+
+.bb {
+  background-color: lightblue;
+}
+
+.banner {
+  max-width: 14400px;
+  margin: 50px auto;
+}
+.banner img {
+  width: 100%;
+  aspect-ratio: 12/3;
+  object-fit: cover;
+}
+
+.card {
+  width: 80%;
+  max-width: 600px;
+  height: 200px;
+  margin: 50px auto;
+  background-color: lightpink;
+  font-size: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* @media screen and (min-width: 1024px) {
+    .card {background-color: lightgreen
+    ;}
+    
+}
+
+@media screen and (768px <= width <= 1023px) {
+    .card {background-color: rgb(236, 224, 110)
+    ;}
+    
+} */
+
+.s1 {
+  margin: 0 auto;
+  width: 90%;
+}
+
+.hot-card {
+  height: 180px;
+  background-color: lightpink;
+}
+.sale-card {
+  height: 340px;
+  background-color: lightsalmon;
+}
+
+.sale-card + .sale-card {
+  margin-top: 20px;
+}
+
+.sale {
+  margin-top: 20px;
+}
+
+.hot-card:nth-of-type(n + 2) {
+  display: none;
+}
+
+@media screen and (min-width: 768px) {
+  .hot-card:nth-of-type(2) {
+    display: block;
+  }
+  .hot {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .sale {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+
+  .sale-card + .sale-card {
+    margin-top: 0;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .hot-card:nth-of-type(3) {
+    display: block;
+  }
+  .hot {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .sale {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+}
