@@ -9,22 +9,43 @@
 </head>
 <body>
     <nav>
+        <input type="checkbox" id="burger-toggle" class="burger-checkbox">
         <div class="logo-wrap">
-            <img class="logo1" src="../images/michelin2.png" alt="">
+            <img class="logo" src="../images/michelin2.png" alt="">
         </div>
         <div class="nav-menu">
-            <ul class="burger-menu">
+            <ul class="burger-menu"> 
                 <li class="menu">MENU
+                <label for="menu1"></label>
+                <input type="radio" name="menu1" id="menu1" class="toggle-secondmenu">
                     <ul class="second-menu">
-                        <!-- <li><a href="#">bar</a></li>
+                        <li><a href="#">bar</a></li>
                         <li><a href="#">bar</a></li> 
-                        <li><a href="#">bar</a></li> -->
+                        <li><a href="#">bar</a></li>
                     </ul>
                 </li>               
-                <li class="menu">MENU</li>
-                <li class="menu">MENU</li>
+                <li class="menu">MENU
+                <label for="menu2"></label>
+                <input type="radio" name="menu1" id="menu2" class="toggle-secondmenu">
+                    <ul class="second-menu">
+                        <li><a href="#">bar</a></li>
+                        <li><a href="#">bar</a></li> 
+                        <li><a href="#">bar</a></li>
+                    </ul>
+                </li>
+                <li class="menu">MENU
+                <label for="menu3"></label>
+                <input type="radio" name="menu1" id="menu3" class="toggle-secondmenu">
+                    <ul class="second-menu">
+                        <li><a href="#">bar</a></li>
+                        <li><a href="#">bar</a></li> 
+                        <li><a href="#">bar</a></li>
+                    </ul>
+                </li>
             </ul>
         </div>
+        
+        <label for="burger-toggle" class="stack"> &#9776 </label>
     </nav>
     
 </body>
